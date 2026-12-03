@@ -4,7 +4,7 @@ title: "Penser l’avenir des entreprises"
 author: Maxime Petit Jean
 category: Article
 project: mesydel
-image: assets/penser-avenir-entreprises/lightbulb.jpg
+image: assets/penser-avenir-entreprises/delphi-rounds.png
 tags:
   - Delphi
   - Prospective
@@ -22,6 +22,8 @@ Dans les deux cas, **le management du groupe a justifié sa décision par un cha
 Ce manque d’attention n’est pas surprenant en soi. **Il est en effet lié au mode de fonctionnement de nombreuses entreprises qui ne prennent plus la peine de penser leurs stratégies sur un temps long.**
 
 Plus qu’un plan établi en réaction à des tendances auxquelles le groupe ne s’est pas préparé, ce qu’il faut à Carrefour et à toute entreprise active dans un secteur ultra-concurrentiel, c’est une réflexion prospective rigoureuse et inclusive qui permette de penser le temps long dans un environnement complexe.
+
+![Prospective en entreprise : trois impératifs. Long terme : sortir des cycles budgétaires annuels liés aux dividendes. Systémique : prendre en compte les multiples dimensions du contexte (structurelles ou conjoncturelles, centrales ou périphériques, globales ou locales, économiques ou sociales). Inclusive : mobiliser l’intelligence collective de la direction, des travailleurs et des consommateurs.](assets/penser-avenir-entreprises/three-requirements.png)
 
 **Trois impératifs sont nécessaires à l’avènement d’une telle réflexion prospective en entreprise.**
 
@@ -49,7 +51,7 @@ Parmi ces solutions, nous pensons que **Mesydel est une solution efficace pour m
 
 **Premièrement**, **Mesydel permet de décloisonner les débats** par l’organisation de plusieurs questionnaires successifs. Le schéma ci-dessous explicite bien le processus d’une enquête de type Delphi :
 
-![](assets/penser-avenir-entreprises/mesydel-process.png)
+![Une question sans réponse unique et un panel d’experts et de parties prenantes passent par le tour 1 (ouvrir : faire émerger les idées), le tour 2 (évaluer : noter et justifier) et le tour 3 (réviser : se repositionner). Entre deux tours, l’animateur analyse les réponses et renvoie au panel une rétroaction contrôlée (statistiques, arguments, citations choisies). Les résultats montrent consensus et dissensus.](assets/penser-avenir-entreprises/delphi-rounds.png)
 Chaque questionnaire permet de collecter une série d’informations et de données qui sont analysées par le(s) modérateur(s) de l’enquête. Ce dernier détermine si un consensus est atteint sur l’ensemble des questions. Si cela n’est pas le cas, un nouveau questionnaire est organisé. Au cours de celui-ci, les participants prennent connaissance des résultats du questionnaire précédent et sont appelés à se positionner sur une série de thématiques en lien avec ces résultats. Cette itération permet aux participants de prendre conscience du positionnement du groupe et de créer un “esprit de groupe” afin de construire ensemble un consensus sur un aspect donné.
 
 Dans certains cas, il est possible qu’aucun consensus n’émerge, même après plusieurs tours de questionnaire. L’enquête permet dès lors d’identifier les points de dissensus afin de les explorer plus en détail et de prendre une décision à leur sujet. Ce processus est inspiré de la méthode Delphi qui est implémentée au sein de Mesydel.

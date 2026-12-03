@@ -32,7 +32,8 @@ L’enquête Mesydel a donc été une phase clé de ce processus de recherche, e
 
 Cette enquête a été menée en **deux tours**. Le premier tour de l’enquête visait à comprendre et à analyser les besoins de celles et ceux qui travaillent dans le secteur de la santé et qui s’engagent, de près ou de loin, dans l’évolution des pratiques et dans l’innovation, sous toutes ses formes. Le panel d’acteurs interrogés était composé de personnes travaillant dans des hôpitaux, à l’université, dans le secteur associatif et en entreprise, principalement dans des petites structures.
 
-![](assets/innovation-sociale-living-lab-sante/mesydel-process.png)
+![L’enquête Delphi en deux tours sur le Living Lab santé idéal, auprès d’un panel d’hôpitaux, d’universités, d’associations et d’entreprises : le tour 1 cherche à comprendre les besoins des acteurs de la santé ; l’animateur analyse les réponses et renvoie au panel une rétroaction contrôlée (actions prioritaires, innovation, obstacles) ; au tour 2, les répondants approfondissent et se positionnent sur les propositions des autres. Les résultats montrent consensus et dissensus, dont une controverse : le Living Lab comme service public, ou comme outil de création de valeur.](assets/innovation-sociale-living-lab-sante/delphi-rounds.png)
+
 Les résultats du premier tour ont permis d’identifier :
 
 - les **actions prioritaires** à mener dans le secteur de la santé;
