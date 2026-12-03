@@ -36,6 +36,8 @@ The Delphi method derives its power from independent initial judgments. When exp
 
 **Conformity vs. convergence.** Classical Delphi achieves consensus through deliberation — experts consciously decide whether to revise after seeing aggregated feedback. RTD can produce what looks like consensus but may partly reflect the natural tendency to align with a visible majority.
 
+![Illustration, not measured data: the spread of answers narrows one step per round in classical Delphi and within a few days in Real-Time Delphi. The same curve can mean convergence (experts persuaded by arguments) or conformity (experts lining up with the visible majority).](assets/real-time-delphi-consensus/01.png)
+
 ## How Mesydel Handles This
 
 Mesydel supports both classical and Real-Time Delphi, with controls designed to let researchers make informed choices:

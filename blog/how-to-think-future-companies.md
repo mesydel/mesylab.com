@@ -52,6 +52,8 @@ Among these solutions, we believe **Mesydel is an effective tool to conduct such
 
 **First, Mesydel allows to decompartmentalise debates** through several successive rounds of questionnaire. The scheme below is explicit about how a Delphi survey usually works:
 
+![A question with no single right answer and a panel of experts and stakeholders go through Round 1 (open: bring out the ideas), Round 2 (evaluate: rate and justify) and Round 3 (revise: take a new position). Between two rounds, the facilitator analyses the answers and sends controlled feedback (statistics, arguments, chosen quotes) into the next round. The results show consensus and dissensus.](assets/how-to-think-future-companies/hero.png)
+
 Each questionnaire aims at collecting qualitative and quantitative information and data that are analysed by the moderators of the survey. They determine whether a consensus is reached for each question. If this is not the case, a new questionnaire is organised in which participants are presented with the results of the previous round and are asked to position themselves in the light of these results. This iterative process allows participants to become aware of the group positioning and to create a sense of community in order to build a consensus on particular aspects.
 
 In certain instances, no consensus is found after several rounds of questionnaire. The survey then allows to identify and explore dissensus points to make a decision regarding them. This process is inspired by the Delphi method implemented within Mesydel.
