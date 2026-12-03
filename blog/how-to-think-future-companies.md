@@ -23,7 +23,7 @@ This lack of future thinking is not a surprise per se. It is related to the func
 
 Rather than a reactive plan to these trends that the company was not ready to face, such a multinational firm, and basically any firm in an ultra-competitive sector, needs thorough and inclusive foresight thinking that allows to consider the long-term in a complex environment.
 
-![Corporate foresight: three requirements. Long-term: look beyond the yearly budget cycle tied to dividends. Systemic: take in the many dimensions of the context (structural or conjectural, central or peripheral, global or local, economic or social). Inclusive: bring in the collective intelligence of management, workers and consumers.](assets/how-to-think-future-companies/01.png)
+![Corporate foresight: three requirements. Long-term: look beyond the yearly budget cycle tied to dividends. Systemic: take in the many dimensions of the context (structural or conjectural, central or peripheral, global or local, economic or social). Inclusive: bring in the collective intelligence of management, workers and consumers.](assets/how-to-think-future-companies/three-requirements.png)
 
 **Three requirements must be met for such corporate foresight to emerge.**
 
