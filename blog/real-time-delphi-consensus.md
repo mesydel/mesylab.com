@@ -55,4 +55,4 @@ Mesydel supports both classical and Real-Time Delphi, with controls designed to 
 
 The two approaches are complementary tools, not competing ones. The right choice depends on the study’s goals and the nature of the questions being asked.
 
-*Mesydel is a Delphi survey platform that supports both classical multi-round studies and Real-Time Delphi. Learn more at*[*mesydel.com*](https://mesydel.com/)*.*
+*Mesydel is a Delphi survey platform that supports both classical multi-round studies and Real-Time Delphi. Learn more at [mesydel.com](https://mesydel.com/).*
