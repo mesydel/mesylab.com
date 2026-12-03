@@ -4,7 +4,7 @@ title: "Innovation sociale par le living lab en matière de santé"
 author: Mesydel
 category: Article
 project: mesydel
-image: assets/innovation-sociale-living-lab-sante/hero.jpg
+image: assets/innovation-sociale-living-lab-sante/stethoscope.jpg
 tags:
   - Living lab
   - Santé
@@ -32,7 +32,7 @@ L’enquête Mesydel a donc été une phase clé de ce processus de recherche, e
 
 Cette enquête a été menée en **deux tours**. Le premier tour de l’enquête visait à comprendre et à analyser les besoins de celles et ceux qui travaillent dans le secteur de la santé et qui s’engagent, de près ou de loin, dans l’évolution des pratiques et dans l’innovation, sous toutes ses formes. Le panel d’acteurs interrogés était composé de personnes travaillant dans des hôpitaux, à l’université, dans le secteur associatif et en entreprise, principalement dans des petites structures.
 
-![](assets/innovation-sociale-living-lab-sante/01.png)
+![](assets/innovation-sociale-living-lab-sante/mesydel-process.png)
 Les résultats du premier tour ont permis d’identifier :
 
 - les **actions prioritaires** à mener dans le secteur de la santé;

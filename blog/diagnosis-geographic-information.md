@@ -4,7 +4,7 @@ title: "Diagnosis and anticipation of changes in geographic information usage"
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/diagnosis-geographic-information/hero.jpg
+image: assets/diagnosis-geographic-information/map.jpg
 tags:
   - Delphi
   - Foresight

@@ -4,7 +4,7 @@ title: "Foresight exploration on renewable energy trajectories"
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/foresight-renewable-energy/hero.jpg
+image: assets/foresight-renewable-energy/wind-turbines.jpg
 tags:
   - Delphi
   - Foresight
@@ -36,7 +36,7 @@ Although part of the project results are contingent on specifics of the Belgian 
 
 For the foresight exercise, two groups of participants were created: a Scenario Builder Group (SBG) and a Stakeholder Panel (SHP). The methodology involved 4 main steps. Mesydel was used in the second and third steps to choose/classify factors and construct scenarios skeletons with the Scenario Builder Group.
 
-![](assets/foresight-renewable-energy/01.png)
+![](assets/foresight-renewable-energy/workshops-and-consultations.png)
 1. **Collection and elaboration of factors influencing energy system development:** A first workshop with the SBG and SHP panels leads to the definition and exploration of 50 major factors having an impact on energy system. Among these 50 factors, the 22 most important were selected, regarding the development objectives fixed for 2050.
 2. **Internet consultation for the selection of 6 most influential factors:** the online consultation was conducted with the SBG group. It was used to achieve a cross-impact analysis of interdependencies between factors, using a 22x22 matrix. Factors were then classified depending on their relations to others: determinant, strategic, regulatory, dependent or autonomous factors. 6 factors were selected based on this first classification.
 3. **Co-construction of scenarios with the Scenario Building Group:** A second round of questions allowed a co-construction of scenario skeletons using these 6 most influential factors. As a mathematical approach would have been too time- and resources-consuming, a more intuitive manner of proceeding was chosen: the experts regrouped consistent hypotheses to attain the 8 sustainability objectives. The combinations were taken as a basis for 3 final possible scenarios. Each of them were then completed with hypotheses on other factors and a backcasting process of the necessary policy interventions needed on the Belgian level.

@@ -4,7 +4,7 @@ title: "Conducting an online Delphi survey"
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/conducting-online-delphi-survey/hero.png
+image: assets/conducting-online-delphi-survey/answer-tagging.png
 tags:
   - Delphi
   - Mesydel
@@ -47,10 +47,10 @@ In terms of logistics, **communication is simpler and more direct with participa
 
 **Language barriers are also removed in Mesydel.** The language of the interface can be chosen according to the respondent’s preferences and skills. It is also possible to respond in the language he/she wishes, whenever the researcher speaks the language. Researchers, in turn, will be able to use the Mesydel tools in the language of their choice.
 
-![](assets/conducting-online-delphi-survey/01.png)
+![](assets/conducting-online-delphi-survey/respondents.png)
 All of these logistical features generate a **much higher participation rate than traditional methodologies** because they facilitate the involvement of the respondents and simplify the work of the moderator. The content generated is ultimately more important and of better quality, since the participants have the possibility to connect, to review and to modify their answers unlimitedly until the deadline. The attrition rate, that is to say drop-outs from round to round, is also weaker thanks to the online method and the personalized reminders. In addition, many surveys are difficult to conduct due to spatial or temporal constraints. Computerization and data centralization greatly reduces these constraints, allowing participants to complete questionnaires at different times of the day, regardless of location or time. Finally, a number of ergonomic safeguards make it almost impossible for the analyst to have manipulation errors: in addition to a user-friendly interface deliberately drawn as a word processing tool, an automatic backup system makes it virtually impossible to lose the answers entered.
 
-![](assets/conducting-online-delphi-survey/02.png)
+![](assets/conducting-online-delphi-survey/round-follow-up.png)
 ### Qualitative analysis tools
 
 Let us now look at the functionalities developed for the analysis of the answers collected. Following the different possible types of questions, the analysis tools integrate qualitative, quantitative and mixed approaches. The software makes it possible to carry out useful displays of information on the whole collected corpus: display of all the answers of a respondent or of respondents from a certain socio-professional category; display of all responses to the same question, respondent per respondent; display of all the answers qualified in a certain way by the analysts by the apposition of “Tags” or “Facets”, etc.
@@ -70,7 +70,7 @@ The general approach is that the researcher remains close to his data. The analy
 
 The **quantitative analysis** tools of Mesydel, for their part, closely correspond to the nature of the questions. Quantitative analysis is facilitated by the visualization of responses and instant generation of graphs. Single- or multiple-choice questions generate bar graphs or pie charts. Numerical questions generate statistical curves. All these data can be easily exported to statistical analysis programs for further processing.
 
-![](assets/conducting-online-delphi-survey/03.png)
+![](assets/conducting-online-delphi-survey/choice-chart.png)
 Thus, the Mesydel tool allows the collection and analysis of **qualitative and quantitative data** on the same corpus of data and in a single iterative collection process. The functionalities developed for the Mesydel software not only improve logistics but also improve the quality of the results and of the analysis of the survey. The platform’s built-in tools — tagging, graphics, annotations, or the automatic export of reports or spreadsheets — simplify the analysis of collected data and save valuable time for the survey moderator.
 
 More specifically, the centralization of the information and the visualization tools of the platform make it possible to contextualize the raw data in three different ways:

@@ -44,11 +44,11 @@ Pour ce qui est de la logistique, la communication est plus simple et plus direc
 
 Les barrières linguistiques sont également dépassées dans Mesydel. La langue de l'interface peut être choisie selon les préférences et compétences du répondant. Il lui est également possible de répondre dans la langue qu'il désire, dans la mesure où le ou les chercheurs parlent cette langue. Les chercheurs, à leur tour, pourront utiliser les outils Mesydel dans la langue de leur choix.
 
-![Gestion des répondants avec Mesydel](assets/mettre-en-place-enquete-delphi/01.png "Gestion des répondants avec Mesydel")
+![Gestion des répondants avec Mesydel](assets/mettre-en-place-enquete-delphi/respondents.png "Gestion des répondants avec Mesydel")
 
 Toutes ces fonctionnalités logistiques génèrent un taux de participation bien supérieur aux méthodologies classiques, car elles facilitent l'implication du répondant et simplifient le travail du modérateur. Le contenu généré est donc au final plus important et de meilleure qualité, puisque les participants ont la possibilité de se connecter, de réviser et de modifier leurs réponses de façon illimitée jusqu'à la deadline. Le taux d'attrition, c'est-à-dire les abandons de tour en tour, sont également plus faibles grâce à l'informatisation de la méthode et aux rappels personnalisés. Par ailleurs, de nombreuses enquêtes sont difficiles à mener en raison de contraintes spatiales ou temporelles. L'informatisation et la centralisation des données réduit fortement ces contraintes, puisque les participants peuvent ainsi compléter les questionnaires à différents moments de la journée, peu importe leur localisation ou leur emploi du temps. Enfin, de nombreux garde-fous ergonomiques sont mis en place pour rendre quasi impossible toute erreur de manipulation de la part du participant : en plus d'une interface de réponse volontairement dépouillée et calquée sur un outil de traitement de texte — qui donne au participant l'impression d'être en terrain connu –, un système de sauvegarde automatique rend virtuellement impossible la perte des réponses saisies.
 
-![Le suivi des tours de questionnaire avec Mesydel](assets/mettre-en-place-enquete-delphi/02.png "Le suivi des tours de questionnaire avec Mesydel")
+![Le suivi des tours de questionnaire avec Mesydel](assets/mettre-en-place-enquete-delphi/round-follow-up.png "Le suivi des tours de questionnaire avec Mesydel")
 
 ## Outils d'analyse qualitative
 
@@ -58,7 +58,7 @@ Les outils d'analyse des réponses qualitatives empruntent et mélangent de mani
 
 Mais aussi, et surtout, ils donnent la possibilité de définir des marqueurs (tags) pour étiqueter chaque idée ou concept qu'il décèle dans une réponse. Il est ensuite possible d'organiser ces tags en « facettes » regroupant des tags de même nature. Par exemple, dans un questionnaire sur les goûts et les couleurs, les tags rouge, vert et bleu relèveront de la facette « couleurs », tandis qu'amer, sucré et salé seront associés à la facette « goûts » (dans une situation réelle, un même tag peut se retrouver dans plusieurs facettes différentes). Les nuages de tags et les facettes produites fournissent au chercheur une structure, voire un premier squelette, de son document final. Il pourrait décider, par exemple, que chaque facette soit une section de ses conclusions, section au sein de laquelle les tags redevenus concepts intelligibles seraient discutés, dans des proportions semblable à leur présence réelle dans les réponses reçues.
 
-![Un outil pour l'analyse des réponses qualitatives : le taguage](assets/mettre-en-place-enquete-delphi/03.png "Un outil pour l'analyse des réponses qualitatives : le taguage")
+![Un outil pour l'analyse des réponses qualitatives : le taguage](assets/mettre-en-place-enquete-delphi/answer-tagging.png "Un outil pour l'analyse des réponses qualitatives : le taguage")
 
 Une caractéristique importante de ces outils d'analyse réside dans leur plasticité : s'ils ont été écrits pour faciliter le travail du chercheur, leur utilisation n'est pas rendue nécessaire au bon fonctionnement de l'outil Mesydel et ils ne contraignent pas le chercheur à analyser son corpus avec une méthodologie prédéterminée. Mesydel est alors susceptible de servir de support technique à la mobilisation de techniques issues de méthodes variées, telles celles issue de la théorie ancrée (Grounded theory methodology, G. Glaser, A. L. Strauss, 1967) ou de l'herméneutique collective (Molitor, 1990). Il encourage le chercheur à utiliser les différents systèmes de tri et d'annotation avec créativité, n'imposant pas à son utilisateur une manière d'utiliser le système d'analyse d'une façon prédéfinie.
 
@@ -71,7 +71,7 @@ De manière générale, le chercheur reste proche de ses données, les analyses 
 
 Les outils d'analyse quantitative de Mesydel, quant à eux, correspondent d'assez près la nature des questions. L'analyse quantitative est facilitée par la visualisation des réponses et la génération instantanée de graphiques. Les questions à choix simples ou multiples génèrent des histogrammes en barres ou des diagrammes circulaires. Les questions numériques génèrent des courbes statistiques. Toutes ces données peuvent être facilement exportées vers des programmes d'analyse statistique pour des traitements plus approfondis.
 
-![Génération de diagrammes pour les questions à choix multiples](assets/mettre-en-place-enquete-delphi/04.png "Génération de diagrammes pour les questions à choix multiples")
+![Génération de diagrammes pour les questions à choix multiples](assets/mettre-en-place-enquete-delphi/choice-chart.png "Génération de diagrammes pour les questions à choix multiples")
 
 Ainsi, l'outil Mesydel autorise la récolte et l'analyse de données qualitatives et quantitatives sur un même corpus de données et dans le cadre d'un seul processus de collecte itératif. Les fonctionnalités développées pour le logiciel Mesydel fluidifient non seulement la logistique mais améliorent également la qualité des résultats et de l'analyse de l'enquête. Les outils intégrés à la plateforme — le taggage, les graphiques, les annotations ou le système d'export automatique de rapports ou de tableurs — simplifient l'analyse des réponses et font gagner un temps précieux au modérateur de l'enquête.
 

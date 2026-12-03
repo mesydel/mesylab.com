@@ -32,7 +32,7 @@ La méthode a été construite pour encourager le consensus sur des thématiques
 
 À l’opposé des enquêtes classiques, la méthode Delphi consiste en une consultation itérative et interactive : un panel de participants est consulté au cours de plusieurs tours, et dans chacun de ces tours, le panel reçoit un retour du tour précédent tout en devant prendre à nouveau position au regard des résultats précédents (processus de feedback contrôlé). En plus du fait de donner leur avis, les participants doivent fournir des feedbacks complémentaires. Il est également important de préserver l’anonymat des répondants. En combinant des questions fermées (ex : choix multiples) et des questions ouvertes, la méthode Delphi produit à la fois des résultats quantitatifs et qualitatifs.
 
-![Delphi process](assets/methode-delphi-intelligence-collective/01.png "Delphi process")
+![Delphi process](assets/methode-delphi-intelligence-collective/delphi-process.png "Delphi process")
 ## Dans quels cas utiliser la méthode Delphi ?
 
 Processus didactique, la méthode Delphi a été conçue dans le but d’offrir les avantages d’une mise en commun et d’un échange d’opinions, de manière à ce que les personnes interrogées puissent découvrir les opinions des autres, sans cette influence excessive que l’on rencontre parfois dans les face à face conventionnels (qui sont généralement dominés par ceux qui parlent le plus fort ou ont le plus de prestige). La technique permet aux participants de traiter d’un problème complexe de manière systématique. Lors de chaque tour, les informations pertinentes sont partagées et enrichissent les connaissances des membres du panel. Ceux-ci sont alors à même de faire des recommandations qui se fondent sur des informations plus complètes.

@@ -4,7 +4,7 @@ title: "Historique de la méthode Delphi"
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/historique-methode-delphi/hero.jpg
+image: assets/historique-methode-delphi/soldiers-silhouettes.jpg
 tags:
   - Delphi
   - Histoire

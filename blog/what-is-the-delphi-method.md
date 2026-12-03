@@ -4,7 +4,7 @@ title: "What is the Delphi method and what is it used for?"
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/what-is-the-delphi-method/hero.png
+image: assets/what-is-the-delphi-method/delphi-loop.png
 tags:
   - Delphi
   - Method

@@ -4,7 +4,7 @@ title: "L’intelligence collective au service de la smart city"
 author: Robin Heynen
 category: Article
 project: mesydel
-image: assets/intelligence-collective-smart-city/hero.jpg
+image: assets/intelligence-collective-smart-city/city-conversations.jpg
 tags:
   - Smart city
   - Intelligence collective
@@ -19,7 +19,7 @@ D’ici 2050, plus de deux tiers de la population mondiale vivra dans des villes
 
 En parallèle de cette croissance démographique, la technologie a connu un développement rapide et important. Cette dernière, à portée de main, s’avère omniprésente dans la vie quotidienne ; elle reconfigure la façon de vivre et de gérer la ville. Pour les habitants, elle facilite les échanges, réduit les distances et simplifie certaines tâches. **Dans la gestion d’une ville, de nouvelles technologies se développent également.** C’est dans ce cadre qu’émerge, dans de nombreuses villes, le concept de smart city, aussi appelée ville intelligente. **La smart city constitue une expression aux multiples facettes**. Six grandes dimensions « smart » peuvent être mises en avant et définissent assez bien ce que recouvre ce concept (Lombardi et al., 2012) :
 
-![](assets/intelligence-collective-smart-city/01.png)
+![](assets/intelligence-collective-smart-city/smart-city-dimensions.png)
 Il est souvent tentant de réduire ce concept à l’utilisation de capteurs pour obtenir des données quantitatives et ainsi améliorer la qualité des services publics. Cela permet de collecter un important volume de données et d’obtenir une vision globale de la ville en temps réel. **Néanmoins, la technologie doit être considérée comme un moyen et non une fin : la smart city n’est pas uniquement technologique, elle est également sociale**. Elle s’appuie notamment sur une dimension “smart people” et sur une dimension “smart governance”, qui promeut les dispositifs participatifs. Ainsi, la smart city se met au service et inclut les citoyens avec pour projet d’améliorer sa qualité de vie et son environnement.
 
 **Dans ce contexte, la participation citoyenne apparait comme un outil essentiel des smart cities**. Toutefois, intégrer le citoyen et prendre son avis en considération dans la gestion de la ville amène plusieurs avantages. D’abord, sur le plan politique, cela permet d’impliquer ce dernier dans la gestion publique. La légitimité démocratique des décisions locales ne s’appuie plus uniquement sur des élections organisées tous les six ans, mais sur des moments démocratiques plus fréquents, identifiés par des processus participatifs multiples (Rosanvallon, 2010). Ensuite, sur le plan social, il est important de créer des lieux où chaque citoyen peut prendre la parole et représenter certains intérêts. Cela permet également de donner la parole à des segments non représentés dans le champ politique traditionnel (Jacquet, 2017). Finalement, les décisions s’appuyant sur un plus grand nombre d’acteurs sont plus rationnelles, par leur prise en compte plus grande de la complexité de l’environnement (Jacquet, 2017). **Il est donc important d’inclure le citoyen dans la gestion urbaine à travers des processus participatifs. Le citoyen représente une source d’information importante et un acteur à ne pas négliger lors de la conception et la gestion d’une smart city** (Nguyen et al, 2017). Cette inclusion du citoyen demeure cependant parfois complexe à mettre en œuvre par les décideurs politiques.

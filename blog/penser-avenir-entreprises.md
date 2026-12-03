@@ -4,7 +4,7 @@ title: "Penser l’avenir des entreprises"
 author: Maxime Petit Jean
 category: Article
 project: mesydel
-image: assets/penser-avenir-entreprises/hero.jpg
+image: assets/penser-avenir-entreprises/lightbulb.jpg
 tags:
   - Delphi
   - Prospective
@@ -49,7 +49,7 @@ Parmi ces solutions, nous pensons que **Mesydel est une solution efficace pour m
 
 **Premièrement**, **Mesydel permet de décloisonner les débats** par l’organisation de plusieurs questionnaires successifs. Le schéma ci-dessous explicite bien le processus d’une enquête de type Delphi :
 
-![](assets/penser-avenir-entreprises/01.png)
+![](assets/penser-avenir-entreprises/mesydel-process.png)
 Chaque questionnaire permet de collecter une série d’informations et de données qui sont analysées par le(s) modérateur(s) de l’enquête. Ce dernier détermine si un consensus est atteint sur l’ensemble des questions. Si cela n’est pas le cas, un nouveau questionnaire est organisé. Au cours de celui-ci, les participants prennent connaissance des résultats du questionnaire précédent et sont appelés à se positionner sur une série de thématiques en lien avec ces résultats. Cette itération permet aux participants de prendre conscience du positionnement du groupe et de créer un “esprit de groupe” afin de construire ensemble un consensus sur un aspect donné.
 
 Dans certains cas, il est possible qu’aucun consensus n’émerge, même après plusieurs tours de questionnaire. L’enquête permet dès lors d’identifier les points de dissensus afin de les explorer plus en détail et de prendre une décision à leur sujet. Ce processus est inspiré de la méthode Delphi qui est implémentée au sein de Mesydel.

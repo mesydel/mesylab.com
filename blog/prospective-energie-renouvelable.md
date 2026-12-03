@@ -4,7 +4,7 @@ title: "Prospective et exploration de trajectoires en matière d’énergie reno
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/prospective-energie-renouvelable/hero.jpg
+image: assets/prospective-energie-renouvelable/wind-turbines.jpg
 tags:
   - Delphi
   - Prospective
@@ -36,7 +36,7 @@ Même si une partie des résultats du projet sont spécifiques au contexte belge
 
 Pour l’exercice de prospective, deux groupes de participants ont été créés : un Groupe de Construction des Scénarios (SBG) et un Panel de Parties Prenantes (SHP). Le processus comprenait 4 étapes. Mesydel a été utilisé dans les étapes 2 et 3 afin de choisir/classer des facteurs et de construire des canevas de scénarios avec le SBG.
 
-![](assets/prospective-energie-renouvelable/01.png)
+![](assets/prospective-energie-renouvelable/workshops-and-consultations.png)
 1. **Collecte et élaboration de facteurs qui influencent le développement du système énergétique :** Un premier atelier avec les deux panels SBG et SHP a mené à la définition et à l’exploration de 50 facteurs essentiels ayant un impact sur le système énergétique. Parmi ces 50 facteurs, les panels ont sélectionné les 22 plus importants, en fonction des objectifs de développement fixés pour 2050.
 2. **Consultation internet pour la sélection des 6 facteurs les plus significatifs :** la consultation en ligne s’est déroulée avec le panel SBG. Elle a été utilisée pour atteindre une analyse structurelle des interdépendances entre les facteurs, en utilisant une matrice englobant les 22 facteurs. Les facteurs ont ensuite été classés en fonction de leurs relations aux autres : facteurs déterminants, stratégiques, régulatoires, dépendants ou autonomes. 6 facteurs significatifs ont été sélectionnés en fonction de cette classification.
 3. **Co-construction des scénarios avec le panel SBG :** Un deuxième tour de questions a permis une réelle co-construction des canevas de 3 scénarios en utilisant les 6 facteurs sélectionnés à l’étape précédente. Une approche mathématique de construction aurait été trop consommatrice en temps et en ressources, c’est pourquoi une approche plus intuitive a été privilégiée. Les experts ont regroupé des hypothèses cohérentes qui permettent d’atteindre les 8 objectifs de durabilité. Les combinaisons d’hypothèses ont formé la base des 3 scénarios possibles. Chacun d’eux a ensuite été complété par des hypothèses sur les autres facteurs et en retraçant les interventions politiques nécessaires au niveau national.

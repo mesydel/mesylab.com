@@ -4,7 +4,7 @@ title: "Real-Time Delphi: Faster Consensus, but at What Cost?"
 author: Martin Erpicum
 category: Article
 project: mesydel
-image: assets/real-time-delphi-consensus/hero.png
+image: assets/real-time-delphi-consensus/live-results.png
 tags:
   - Delphi
   - Real-Time Delphi

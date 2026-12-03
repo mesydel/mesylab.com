@@ -4,7 +4,7 @@ title: "Diagnostic et anticipation des changements d’usages relatifs à l’in
 author: Mylène Rivière
 category: Article
 project: mesydel
-image: assets/diagnostic-information-geographique/hero.jpg
+image: assets/diagnostic-information-geographique/map.jpg
 tags:
   - Delphi
   - Prospective
